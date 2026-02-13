@@ -16,7 +16,8 @@ Explanation: For the given array,
 - There is no greater element for 20 on the right side. So we consider NGE as -1.
   
 Sample Input 1:
-5\n
+5
+
 1 5 3 4 2
 
 
@@ -25,7 +26,8 @@ Sample Output 1:
 
 
 Sample Input 2:
-5\n
+5
+
 5 5 5 5 5
 
 
